@@ -75,12 +75,6 @@ export const Projects: React.FC = () => {
                 Mukundra Prime – Raipura, Kota
               </h2>
             </div>
-            <div className="flex items-center gap-3">
-              <span className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-full bg-amber-50 text-amber-900 text-xs font-bold border border-amber-200">
-                <BadgeCheck className="w-4 h-4 text-[#8A6632]" />
-                <span>RERA &amp; UIT Approved</span>
-              </span>
-            </div>
           </motion.div>
 
           {/* Main Card */}

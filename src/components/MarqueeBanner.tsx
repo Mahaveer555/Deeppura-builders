@@ -8,7 +8,7 @@ interface MarqueeBannerProps {
 
 export const MarqueeBanner: React.FC<MarqueeBannerProps> = ({ variant = 'light' }) => {
   const items = [
-    { text: "RERA & UIT Kota Approved Township", icon: ShieldCheck, color: 'gold' },
+    { text: "100% Clear Title & Bank Loan Approved Township", icon: ShieldCheck, color: 'gold' },
     { text: "Direct 100 Ft. Wide Masterplan Road Access", icon: Building, color: 'gold' },
     { text: "Up to 90% Bank Loan Available (SBI, ICICI, Axis, BOB)", icon: Landmark, color: 'gold' },
     { text: "1, 2 & 3 BHK Verified Architectural Blueprints", icon: CheckCircle2, color: 'gold' },

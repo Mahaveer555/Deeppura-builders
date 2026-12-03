@@ -94,16 +94,6 @@ export const MukundraPrime: React.FC = () => {
                   </span>
                   Ongoing Residential Development
                 </span>
-
-                <span className="px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-bold shadow-xs flex items-center gap-2 hover:bg-white/20 transition-colors">
-                  <img src="/assets/badges/rera-approved.png" alt="RERA Approved" className="w-5 h-5 object-contain" />
-                  <span>RERA APPROVED</span>
-                </span>
-
-                <span className="px-3.5 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-bold shadow-xs flex items-center gap-2 hover:bg-white/20 transition-colors">
-                  <img src="/assets/badges/uit-approved.png" alt="UIT Approved" className="w-5 h-5 object-contain" />
-                  <span>UIT APPROVED</span>
-                </span>
               </motion.div>
 
               {/* Main Headline */}
@@ -321,49 +311,6 @@ export const MukundraPrime: React.FC = () => {
               <div className="p-2.5 text-center text-xs text-slate-500">
                 Mukundra Prime: Contemporary Living Room &amp; Modular Kitchen
               </div>
-
-              {/* Official Approvals & Compliance Seals */}
-              <div className="mt-4 p-5 rounded-2xl bg-white border border-[#E8D8B3] shadow-md flex items-center justify-between gap-4">
-                <div className="flex items-center gap-3">
-                  <img 
-                    src="/assets/badges/rera-approved.png" 
-                    alt="RERA Approved" 
-                    className="w-12 h-12 sm:w-14 sm:h-14 object-contain hover:scale-105 transition-transform" 
-                  />
-                  <div>
-                    <div className="text-[10px] font-black uppercase text-red-700 tracking-wider">
-                      RERA Approved
-                    </div>
-                    <div className="text-xs sm:text-sm font-bold text-[#8A6632]">
-                      RAJ/P/2025/3532
-                    </div>
-                    <div className="text-[10px] text-slate-500">
-                      100% Legal Clearance
-                    </div>
-                  </div>
-                </div>
-
-                <div className="h-10 w-px bg-slate-200" />
-
-                <div className="flex items-center gap-3">
-                  <img 
-                    src="/assets/badges/uit-approved.png" 
-                    alt="UIT Kota Approved" 
-                    className="w-12 h-12 sm:w-14 sm:h-14 object-contain hover:scale-105 transition-transform" 
-                  />
-                  <div>
-                    <div className="text-[10px] font-black uppercase text-amber-800 tracking-wider">
-                      UIT Approved
-                    </div>
-                    <div className="text-xs sm:text-sm font-bold text-[#8A6632]">
-                      UIT Kota Sanctioned
-                    </div>
-                    <div className="text-[10px] text-slate-500">
-                      Masterplan Approved
-                    </div>
-                  </div>
-                </div>
-              </div>
             </motion.div>
 
           </div>
@@ -394,7 +341,14 @@ export const MukundraPrime: React.FC = () => {
 
           {/* Unit Plan Image Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            {['/assets/unit-plans/unit_plan_1.jpg', '/assets/unit-plans/unit_plan_2.jpg', '/assets/unit-plans/unit_plan_3.jpg', '/assets/unit-plans/unit_plan_4.jpg', '/assets/unit-plans/unit_plan_5.jpg', '/assets/unit-plans/unit_plan_6.jpg'].map((src, idx) => (
+            {[
+              { src: '/assets/floor-plans/brochure/1bhk-standard-3d.jpg', label: '1 BHK Standard — 3D Plan' },
+              { src: '/assets/floor-plans/brochure/1bhk-deluxe-3d.jpg', label: '1 BHK Deluxe — 3D Plan' },
+              { src: '/assets/floor-plans/brochure/2bhk-standard-700sqft-3d.jpg', label: '2 BHK Standard (700.15 sq.ft.) — 3D Plan' },
+              { src: '/assets/floor-plans/brochure/2bhk-standard-700sqft-2d.jpg', label: '2 BHK Standard (700.15 sq.ft.) — 2D Layout' },
+              { src: '/assets/floor-plans/brochure/3bhk-standard-755sqft-3d.jpg', label: '3 BHK Standard (755 sq.ft.) — 3D Plan' },
+              { src: '/assets/floor-plans/brochure/3bhk-deluxe-960sqft-3d.jpg', label: '3 BHK Deluxe (960 sq.ft.) — 3D Plan' },
+            ].map((plan, idx) => (
               <motion.div
                 key={idx}
                 initial={{ opacity: 0, y: 25 }}
@@ -402,13 +356,13 @@ export const MukundraPrime: React.FC = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: (idx % 3) * 0.1 }}
                 onClick={() => {
-                  const galleryIdx = projectGallery.findIndex((g) => g.url === src);
+                  const galleryIdx = projectGallery.findIndex((g) => g.url === plan.src);
                   if (galleryIdx >= 0) openLightboxAtIndex(galleryIdx);
                   else {
                     projectGallery.push({
-                      url: src,
-                      captionEn: `Unit Plan ${idx + 1}`,
-                      captionHi: `Unit Plan ${idx + 1}`,
+                      url: plan.src,
+                      captionEn: plan.label,
+                      captionHi: plan.label,
                       category: 'Floor Plans'
                     });
                     openLightboxAtIndex(projectGallery.length - 1);
@@ -418,8 +372,8 @@ export const MukundraPrime: React.FC = () => {
               >
                 <div className="relative aspect-[16/10] overflow-hidden bg-slate-50 p-4 flex items-center justify-center">
                   <img
-                    src={src}
-                    alt={`Unit Plan ${idx + 1}`}
+                    src={plan.src}
+                    alt={plan.label}
                     className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
@@ -428,6 +382,10 @@ export const MukundraPrime: React.FC = () => {
                       Click to Enlarge
                     </span>
                   </div>
+                </div>
+                <div className="px-4 py-3 border-t border-slate-100 text-xs font-bold text-slate-800 flex items-center justify-between">
+                  <span>{plan.label}</span>
+                  <span className="text-amber-800">View &rarr;</span>
                 </div>
               </motion.div>
             ))}

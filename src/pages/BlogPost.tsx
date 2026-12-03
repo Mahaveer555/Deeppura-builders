@@ -361,7 +361,7 @@ export const BlogPost: React.FC = () => {
               Looking for 1, 2 or 3 BHK Flats in Kota?
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 mt-2 max-w-2xl leading-relaxed">
-              Explore <strong>Mukundra Prime</strong> on 100 Ft. Road, Raipura. Starting at ₹15 Lakhs* with swimming pool, temple, gym, and 14+ resort amenities. 100% RERA &amp; UIT approved.
+              Explore <strong>Mukundra Prime</strong> on 100 Ft. Road, Raipura. Starting at ₹15 Lakhs* with swimming pool, temple, gym, and 14+ amenities. Up to 90% bank loan facility available.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-3">
               <a

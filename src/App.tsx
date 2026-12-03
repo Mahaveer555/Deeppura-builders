@@ -29,7 +29,7 @@ export const routeMeta: Record<string, { title: string; description: string }> =
     description: 'Explore premium residential projects and luxury 1, 2 & 3 BHK apartments in Kota, Rajasthan. Discover DEEPPURA GROUP projects and find your dream home.'
   },
   '/projects/mukundra-prime': {
-    title: 'Mukundra Prime Kota | Luxury 1, 2 & 3 BHK Flats on 100 Ft. Road, Raipura | RERA Approved',
+    title: 'Mukundra Prime Kota | Luxury 1, 2 & 3 BHK Flats on 100 Ft. Road, Raipura | DEEPPURA GROUP',
     description: 'Mukundra Prime by DEEPPURA GROUP: Ultra-modern 1, 2 & 3 BHK residences on 100 Ft. Road, Raipura, Kota. Adjacent to 200 Bigha Herbal Park & Allen Institute. 14+ amenities, pre-approved bank loans.'
   },
   '/projects/mukundra-heights': {
@@ -57,11 +57,11 @@ export const routeMeta: Record<string, { title: string; description: string }> =
     description: 'Enjoy 14 verified resort amenities at Mukundra Prime, Raipura, Kota: freshwater swimming pool, on-site stone temple, kids outdoor play park, open calisthenics gym, landscaped green parks, and 24x7 security.'
   },
   '/floor-plans': {
-    title: 'Floor Plans & 3D Unit Layouts (1, 2 & 3 BHK) | RERA Reg. RAJ/P/2025/3532 | Mukundra Prime Kota',
+    title: 'Floor Plans & 3D Unit Layouts (1, 2 & 3 BHK) | Mukundra Prime Kota',
     description: 'View verified architectural floor plans and 3D isometric layout designs for 1 BHK Standard, 1 BHK Deluxe, 2 BHK (701.5 sq. ft.), and 3 BHK Deluxe (960 sq. ft.) flats at Mukundra Prime, Kota.'
   },
   '/unit-plan': {
-    title: 'Floor Plans & 3D Unit Layouts (1, 2 & 3 BHK) | RERA Reg. RAJ/P/2025/3532 | Mukundra Prime Kota',
+    title: 'Floor Plans & 3D Unit Layouts (1, 2 & 3 BHK) | Mukundra Prime Kota',
     description: 'View verified architectural floor plans and 3D isometric layout designs for 1 BHK Standard, 1 BHK Deluxe, 2 BHK (701.5 sq. ft.), and 3 BHK Deluxe (960 sq. ft.) flats at Mukundra Prime, Kota.'
   },
   '/gallery': {

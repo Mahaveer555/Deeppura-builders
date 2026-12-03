@@ -153,18 +153,6 @@ const inlineBookFlipVariants: any = {
   }),
 };
 
-const unitPlanImages = [
-  { id: 1, src: '/assets/unit-plans/unit_plan_1.jpg' },
-  { id: 2, src: '/assets/unit-plans/unit_plan_2.jpg' },
-  { id: 3, src: '/assets/unit-plans/unit_plan_3.jpg' },
-  { id: 4, src: '/assets/unit-plans/unit_plan_4.jpg' },
-  { id: 5, src: '/assets/unit-plans/unit_plan_5.jpg' },
-  { id: 6, src: '/assets/unit-plans/unit_plan_6.jpg' },
-  { id: 7, src: '/assets/unit-plans/unit_plan_7.jpg' },
-  { id: 8, src: '/assets/unit-plans/unit_plan_8.jpg' },
-  { id: 9, src: '/assets/unit-plans/unit_plan_9.jpg' },
-];
-
 export const FloorPlans: React.FC = () => {
   const [selectedPlanTab, setSelectedPlanTab] = useState<'brochure' | 'cutaways' | 'blueprints'>('brochure');
   const [brochureModalOpen, setBrochureModalOpen] = useState(false);
@@ -226,13 +214,6 @@ export const FloorPlans: React.FC = () => {
       captionHi: `${p.name} - 2D Architectural Blueprint (${p.area})`,
       category: 'Official Brochure Plan',
     })),
-    // Additional Architectural Blueprints
-    ...unitPlanImages.map((u) => ({
-      url: u.src,
-      captionEn: `Architectural Blueprint Unit Plan ${u.id}`,
-      captionHi: `Architectural Blueprint Unit Plan ${u.id}`,
-      category: '2D Unit Plan',
-    }))
   ];
 
   const openLightbox = (idx: number) => {
@@ -273,20 +254,8 @@ export const FloorPlans: React.FC = () => {
             UNIT <span className="text-[#C5A46D]">PLAN</span>
           </h1>
           <h2 className="text-xs sm:text-sm md:text-base font-semibold tracking-wider text-slate-200">
-            RERA No.-RAJ/P/2025/3532 • UIT Kota Masterplan Approved
+            1, 2 &amp; 3 BHK Luxury Residences • 100 Ft. Road, Raipura, Kota
           </h2>
-
-          {/* Verification Badges */}
-          <div className="flex items-center justify-center gap-3 pt-1">
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-bold shadow-xs">
-              <img src="/assets/badges/rera-approved.png" alt="RERA Approved" className="w-4 h-4 object-contain" />
-              <span>RERA APPROVED</span>
-            </span>
-            <span className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs font-bold shadow-xs">
-              <img src="/assets/badges/uit-approved.png" alt="UIT Approved" className="w-4 h-4 object-contain" />
-              <span>UIT KOTA APPROVED</span>
-            </span>
-          </div>
 
           <div className="pt-2">
             <nav className="inline-flex items-center gap-2 text-xs font-bold tracking-widest uppercase text-slate-300">
@@ -768,53 +737,6 @@ export const FloorPlans: React.FC = () => {
                 Download PDF (8.5 MB)
               </a>
             </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Additional 2D Unit Plan Blueprints */}
-      <section className="py-12 sm:py-16 bg-slate-50 border-b border-[#E8D8B3]">
-        <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center max-w-2xl mx-auto mb-10">
-            <span className="text-xs font-bold uppercase tracking-wider text-slate-500">
-              Master Blueprints
-            </span>
-            <h3 className="text-xl sm:text-2xl font-black text-[#8A6632] mt-1">
-              Detailed Structural Unit Plan Blueprints
-            </h3>
-            <p className="text-slate-600 text-xs sm:text-sm mt-1">
-              Click any blueprint below to inspect high-resolution architectural schematics in full detail.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {unitPlanImages.map((item, index) => (
-              <motion.div
-                key={item.id}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.4, delay: (index % 3) * 0.1 }}
-                className="rounded-2xl bg-white border border-[#E8D8B3] hover:border-amber-400 shadow-sm hover:shadow-xl transition-all duration-300 group cursor-pointer p-4 flex flex-col justify-between"
-                onClick={() => openLightbox(8 + officialBrochurePlans.length * 2 + index)}
-              >
-                <div className="aspect-[4/3] bg-slate-50 rounded-xl overflow-hidden flex items-center justify-center p-2 mb-3">
-                  <img
-                    src={item.src}
-                    alt={`Unit Plan Blueprint ${item.id}`}
-                    className="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
-                    loading="lazy"
-                  />
-                </div>
-                <div className="flex items-center justify-between pt-2 border-t border-slate-100 text-xs">
-                  <span className="font-bold text-slate-800">Unit Blueprint #{item.id}</span>
-                  <span className="text-amber-800 font-bold flex items-center gap-1 group-hover:translate-x-0.5 transition-transform">
-                    <span>View</span>
-                    <Maximize2 className="w-3 h-3" />
-                  </span>
-                </div>
-              </motion.div>
-            ))}
           </div>
         </div>
       </section>

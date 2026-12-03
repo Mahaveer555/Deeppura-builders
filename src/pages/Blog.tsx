@@ -277,7 +277,7 @@ export const Blog: React.FC = () => {
               Explore Mukundra Prime on 100 Ft. Road, Raipura, Kota
             </h2>
             <p className="text-sm text-slate-300 mt-2 leading-relaxed">
-              RERA Approved (RAJ/P/2025/3532) &amp; UIT Sanctioned luxury 1, 2 &amp; 3 BHK residences with 14+ resort amenities, swimming pool, on-site temple, and up to 90% pre-approved bank loans.
+              Luxury 1, 2 &amp; 3 BHK residences on 100 Ft. Road with 14+ amenities, swimming pool, on-site temple, and up to 90% pre-approved bank loans.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-4">
               <Link
@@ -301,3 +301,4 @@ export const Blog: React.FC = () => {
     </div>
   );
 };
+

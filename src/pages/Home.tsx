@@ -401,46 +401,11 @@ export const Home: React.FC = () => {
               <span className="px-3.5 py-1.5 rounded-full bg-black/40 backdrop-blur-md border border-white/25 text-white shadow-sm">
                 100 Ft. Road
               </span>
-              <span className="px-3.5 py-1.5 rounded-full bg-black/40 backdrop-blur-md border border-white/25 text-white shadow-sm flex items-center gap-2 hover:bg-black/60 transition-colors">
-                <img src="/assets/badges/rera-approved.png" alt="RERA Approved" className="w-5 h-5 object-contain" />
-                <span>RERA APPROVED</span>
-              </span>
-              <span className="px-3.5 py-1.5 rounded-full bg-black/40 backdrop-blur-md border border-white/25 text-white shadow-sm flex items-center gap-2 hover:bg-black/60 transition-colors">
-                <img src="/assets/badges/uit-approved.png" alt="UIT Approved" className="w-5 h-5 object-contain" />
-                <span>UIT APPROVED</span>
-              </span>
               <span className="px-3.5 py-1.5 rounded-full bg-[#C5A46D]/25 backdrop-blur-md border border-amber-400/50 text-amber-200 shadow-sm">
                 Up to 90% Loan
               </span>
             </div>
 
-          </div>
-        </div>
-
-        {/* Floating Government Verification Seals (Top Right of Hero on Large Screens) */}
-        <div className="hidden lg:flex items-center gap-3 absolute top-28 right-8 z-20 px-4 py-2.5 rounded-2xl bg-white/95 backdrop-blur-xl border border-slate-200 shadow-2xl">
-          <div className="flex items-center gap-2.5">
-            <img 
-              src="/assets/badges/rera-approved.png" 
-              alt="Rajasthan RERA Approved" 
-              className="w-10 h-10 object-contain drop-shadow-sm hover:scale-105 transition-transform" 
-            />
-            <img 
-              src="/assets/badges/uit-approved.png" 
-              alt="UIT Kota Approved" 
-              className="w-10 h-10 object-contain drop-shadow-sm hover:scale-105 transition-transform" 
-            />
-          </div>
-          <div className="border-l border-slate-200 pl-3">
-            <div className="text-[10px] font-black uppercase tracking-wider text-slate-900">
-              Government Verified
-            </div>
-            <div className="text-[11px] font-bold text-amber-800">
-              RERA &amp; UIT Approved
-            </div>
-            <div className="text-[9px] text-slate-500 font-medium">
-              RAJ/P/2025/3532
-            </div>
           </div>
         </div>
 
@@ -589,9 +554,9 @@ export const Home: React.FC = () => {
             >
               <div className="relative rounded-2xl overflow-hidden shadow-2xl border border-slate-200 bg-slate-100 group">
                 <img
-                  src="/assets/home/family-living-gold.jpg"
-                  alt="DEEPPURA GROUP Luxury Family Living Space"
-                  className="w-full aspect-[4/5] object-cover group-hover:scale-105 transition-transform duration-700"
+                  src="/assets/home/family-living-authentic.jpg"
+                  alt="Happy Indian Family at Home - DEEPPURA GROUP Kota"
+                  className="w-full aspect-[4/5] object-cover object-top group-hover:scale-105 transition-transform duration-700"
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-slate-950/80 via-slate-950/20 to-transparent"></div>
 
@@ -1045,7 +1010,11 @@ export const Home: React.FC = () => {
 
           {/* Unit Plans Grid */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8">
-            {['/assets/unit-plans/unit_plan_1.jpg', '/assets/unit-plans/unit_plan_2.jpg', '/assets/unit-plans/unit_plan_3.jpg'].map((src, idx) => (
+            {[
+              { src: '/assets/floor-plans/brochure/1bhk-deluxe-3d.jpg', label: '1 BHK Deluxe — 3D Plan' },
+              { src: '/assets/floor-plans/brochure/2bhk-standard-700sqft-3d.jpg', label: '2 BHK Standard (700.15 sq.ft.) — 3D Plan' },
+              { src: '/assets/floor-plans/brochure/3bhk-deluxe-960sqft-3d.jpg', label: '3 BHK Deluxe (960 sq.ft.) — 3D Plan' },
+            ].map((plan, idx) => (
               <motion.div
                 key={idx}
                 initial={{ opacity: 0, y: 25 }}
@@ -1053,13 +1022,13 @@ export const Home: React.FC = () => {
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: idx * 0.1 }}
                 onClick={() => {
-                  const galleryIdx = galleryImages.findIndex((g) => g.url === src);
+                  const galleryIdx = galleryImages.findIndex((g) => g.url === plan.src);
                   if (galleryIdx >= 0) openLightboxAtIndex(galleryIdx);
                   else {
                     galleryImages.push({
-                      url: src,
-                      captionEn: `Unit Plan ${idx + 1}`,
-                      captionHi: `Unit Plan ${idx + 1}`,
+                      url: plan.src,
+                      captionEn: plan.label,
+                      captionHi: plan.label,
                       category: 'Unit Plan'
                     });
                     openLightboxAtIndex(galleryImages.length - 1);
@@ -1069,8 +1038,8 @@ export const Home: React.FC = () => {
               >
                 <div className="relative aspect-[16/10] overflow-hidden bg-slate-50 p-4 flex items-center justify-center">
                   <img
-                    src={src}
-                    alt={`Unit Plan ${idx + 1}`}
+                    src={plan.src}
+                    alt={plan.label}
                     className="w-full h-full object-contain group-hover:scale-105 transition-transform duration-500"
                     loading="lazy"
                   />
@@ -1079,6 +1048,10 @@ export const Home: React.FC = () => {
                       Click to Enlarge
                     </span>
                   </div>
+                </div>
+                <div className="px-4 py-3 border-t border-slate-100 text-xs font-bold text-slate-800 flex items-center justify-between">
+                  <span>{plan.label}</span>
+                  <span className="text-amber-800">View &rarr;</span>
                 </div>
               </motion.div>
             ))}

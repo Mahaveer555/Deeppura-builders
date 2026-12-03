@@ -350,21 +350,21 @@ export const mukundraPrimeProject: Project = {
       category: 'amenity'
     },
     {
-      url: '/assets/unit-plans/unit_plan_1.jpg',
-      captionEn: '1 BHK Type - A Unit Plan',
-      captionHi: '1 BHK Type - A Unit Plan',
+      url: '/assets/floor-plans/brochure/1bhk-deluxe-3d.jpg',
+      captionEn: '1 BHK Deluxe — 3D Furnished Unit Plan',
+      captionHi: '1 BHK Deluxe — 3D Furnished Unit Plan',
       category: 'floorPlan'
     },
     {
-      url: '/assets/unit-plans/unit_plan_2.jpg',
-      captionEn: '1 BHK Type - B Unit Plan',
-      captionHi: '1 BHK Type - B Unit Plan',
+      url: '/assets/floor-plans/brochure/2bhk-standard-700sqft-3d.jpg',
+      captionEn: '2 BHK Standard (700.15 sq.ft.) — 3D Furnished Unit Plan',
+      captionHi: '2 BHK Standard (700.15 sq.ft.) — 3D Furnished Unit Plan',
       category: 'floorPlan'
     },
     {
-      url: '/assets/unit-plans/unit_plan_3.jpg',
-      captionEn: '2 BHK Type - A Unit Plan',
-      captionHi: '2 BHK Type - A Unit Plan',
+      url: '/assets/floor-plans/brochure/3bhk-deluxe-960sqft-3d.jpg',
+      captionEn: '3 BHK Deluxe (960 sq.ft.) — 3D Furnished Unit Plan',
+      captionHi: '3 BHK Deluxe (960 sq.ft.) — 3D Furnished Unit Plan',
       category: 'floorPlan'
     }
   ]

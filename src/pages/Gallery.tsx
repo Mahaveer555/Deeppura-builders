@@ -199,24 +199,6 @@ export const Gallery: React.FC = () => {
       category: 'Amenities'
     },
     {
-      url: '/assets/unit-plans/unit_plan_1.jpg',
-      captionEn: '1 BHK Type - A Architectural Unit Plan Layout',
-      captionHi: '1 BHK Type - A Architectural Unit Plan Layout',
-      category: 'Floor Plans'
-    },
-    {
-      url: '/assets/unit-plans/unit_plan_3.jpg',
-      captionEn: '2 BHK Type - A Architectural Unit Plan Layout (701.5 sq. ft.)',
-      captionHi: '2 BHK Type - A Architectural Unit Plan Layout (701.5 sq. ft.)',
-      category: 'Floor Plans'
-    },
-    {
-      url: '/assets/unit-plans/unit_plan_5.jpg',
-      captionEn: '3 BHK Type - A Architectural Unit Plan Layout',
-      captionHi: '3 BHK Type - A Architectural Unit Plan Layout',
-      category: 'Floor Plans'
-    },
-    {
       url: '/assets/completed-projects/mukundra-heights.jpg',
       captionEn: 'Mukundra Heights (R.K. Puram, Kota) - Delivered Landmark',
       captionHi: 'Mukundra Heights (R.K. Puram, Kota) - Delivered Landmark',

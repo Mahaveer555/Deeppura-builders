@@ -202,46 +202,6 @@ export const Footer: React.FC = () => {
 
         </div>
 
-        {/* Official Approvals & Government Compliance Trust Bar */}
-        <div className="py-6 my-6 border-y border-[#382C1D] flex flex-wrap items-center justify-between gap-6">
-          <div className="flex items-center gap-4">
-            <img 
-              src="/assets/badges/rera-approved.png" 
-              alt="RERA Approved" 
-              className="w-12 h-12 object-contain" 
-            />
-            <div>
-              <div className="text-xs font-black uppercase text-[#C5A46D] tracking-wider">
-                Rajasthan RERA Registered
-              </div>
-              <div className="text-xs text-slate-300">
-                Mukundra Prime Reg. No: <strong className="text-white font-bold">RAJ/P/2025/3532</strong> • 100% Legally Compliant
-              </div>
-            </div>
-          </div>
-
-          <div className="flex items-center gap-4">
-            <img 
-              src="/assets/badges/uit-approved.png" 
-              alt="UIT Kota Approved" 
-              className="w-12 h-12 object-contain" 
-            />
-            <div>
-              <div className="text-xs font-black uppercase text-[#C5A46D] tracking-wider">
-                UIT Kota Sanctioned
-              </div>
-              <div className="text-xs text-slate-300">
-                Urban Improvement Trust Kota Masterplan Approved Township
-              </div>
-            </div>
-          </div>
-
-          <div className="hidden lg:flex items-center gap-2.5 px-4 py-2 rounded-xl bg-[#241D14] border border-[#C5A46D]/40 text-[#FAF7F0] text-xs font-semibold">
-            <span className="w-2 h-2 rounded-full bg-[#C5A46D]" />
-            <span>Pre-Approved Bank Loans (SBI, HDFC, ICICI, BOB, Axis, Kotak)</span>
-          </div>
-        </div>
-
         {/* Bottom Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-400">
           <div>

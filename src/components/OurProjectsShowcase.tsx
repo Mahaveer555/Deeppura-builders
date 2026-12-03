@@ -199,25 +199,6 @@ export const OurProjectsShowcase: React.FC<OurProjectsShowcaseProps> = ({ onImag
                       </span>
                     </div>
 
-                    {/* Official RERA & UIT Badges for Mukundra Prime */}
-                    {project.id === 'mukundra-prime' && (
-                      <div className="absolute top-3 right-3 z-10 flex items-center gap-1.5 bg-white/95 backdrop-blur-md px-2.5 py-1 rounded-full border border-[#E8D8B3] shadow-md">
-                        <img 
-                          src="/assets/badges/rera-approved.png" 
-                          alt="RERA Approved" 
-                          className="w-4 h-4 object-contain" 
-                          title="RERA Approved: RAJ/P/2025/3532" 
-                        />
-                        <img 
-                          src="/assets/badges/uit-approved.png" 
-                          alt="UIT Approved" 
-                          className="w-4 h-4 object-contain" 
-                          title="UIT Kota Approved" 
-                        />
-                        <span className="text-[10px] font-black text-slate-800 tracking-wider">VERIFIED</span>
-                      </div>
-                    )}
-
                     {/* Subtle Overlay Action on Hover */}
                     <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end justify-center pb-4 pointer-events-none">
                       <span className="text-[#8A6632] text-xs font-bold tracking-wider uppercase flex items-center gap-1.5 bg-white/95 px-3.5 py-1.5 rounded-full backdrop-blur-sm border border-[#E8D8B3] shadow-md">
